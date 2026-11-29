@@ -147,6 +147,22 @@
   "learn-data-structures-and-algorithms-python-2": {
    "title": "Python で学ぶデータ構造とアルゴリズム 2",
    "description": "ダイクストラ法、ベルマン–フォード法、ヒープ、A* 探索、N クイーン、動的計画法、編集距離、線形計画法を、Python で手を動かしながら学べるコースです。"
+  },
+  "learn-functional-programming-python": {
+   "title": "Python で学ぶ関数型プログラミング",
+   "description": "Python を使い、純粋関数・再帰・クロージャ・カリー化・デコレーターなど、関数型プログラミングの考え方を手を動かしながら学べるコースです。"
+  },
+  "learn-cryptography-golang": {
+   "title": "Go で学ぶ暗号技術",
+   "description": "Go を使って、共通鍵暗号・公開鍵暗号・ハッシュ関数・電子署名・鍵導出といった暗号技術の基本を、実際にコードを書きながら学べるコースです。"
+  },
+  "learn-sql": {
+   "title": "SQL 入門",
+   "description": "データベースの基本から、テーブル設計、CRUD、クエリ、集計、サブクエリ、正規化、結合、パフォーマンスまで、実際に SQL を書きながら学べるコースです。"
+  },
+  "learn-power-bi": {
+   "title": "Power BI 入門",
+   "description": "Power BI Desktop を使い、データの取り込みから DAX、グラフ作成、ダッシュボードの設計・共有まで、実務で使えるデータビジュアライゼーションを手を動かして学べるコースです。"
   }
  }
 }
