@@ -207,6 +207,10 @@
   "learn-pandas": {
    "title": "pandas 入門",
    "description": "Python の pandas を使って、データの読み込みから整形、クリーニング、結合まで、実践的なデータ処理を手を動かしながら学べるコースです。"
+  },
+  "learn-web-security-typescript": {
+   "title": "TypeScript で学ぶ Web セキュリティ",
+   "description": "TypeScript 製の脆弱な Web アプリを相手に、認証・認可・インジェクション・XSS などの脆弱性を自分の手で修正しながら、実践的な Web セキュリティを学べるコースです。"
   }
  }
 }
