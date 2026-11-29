@@ -115,6 +115,34 @@
   "learn-pub-sub-rabbitmq-typescript": {
    "title": "Pub/Sub 入門：RabbitMQ と TypeScript",
    "description": "RabbitMQ と TypeScript を使って、Pub/Sub の考え方から、キュー、ルーティング、配信保証、スケーリングまで、手を動かしながら学べるコースです。"
+  },
+  "learn-file-servers-s3-cloudfront-golang": {
+   "title": "ファイルサーバーと CDN 入門：S3、CloudFront、Go",
+   "description": "ファイルサーバーと CDN の基礎を、Go、AWS S3、CloudFront を使って動画サービス「Tubely」を作りながら学べるコースです。"
+  },
+  "learn-file-servers-s3-cloudfront-typescript": {
+   "title": "ファイルサーバーと CDN 入門：S3、CloudFront、TypeScript",
+   "description": "大きなファイルの保存と配信を、ファイルシステム、AWS S3、CloudFront、動画ストリーミング、署名付き URL まで、TypeScript と Bun で実際にアプリを作りながら学べるコースです。"
+  },
+  "learn-http-servers-golang": {
+   "title": "Go で学ぶ HTTP サーバー",
+   "description": "Go の標準ライブラリだけで、ルーティングや JSON、Postgres、認証・認可、Webhook まで備えた本格的な HTTP サーバー「Chirpy」を最初から作りながら学べるコースです。"
+  },
+  "learn-http-servers-typescript": {
+   "title": "TypeScript で学ぶ HTTP サーバー",
+   "description": "ルーティング、ミドルウェア、認証、API まで、TypeScript で Web のサーバー側を作りながら学べるコースです。"
+  },
+  "learn-job-search": {
+   "title": "プログラマーの就職活動入門",
+   "description": "ポートフォリオ、GitHub、レジュメ、LinkedIn から応募、ネットワーキング、面接、引っ越しまで、プログラマーとして最初の仕事をつかむための就職活動を学べるコースです。"
+  },
+  "learn-kubernetes": {
+   "title": "Kubernetes 入門",
+   "description": "Pod、デプロイメント、サービス、ストレージ、スケーリングまで、Minikube を使って手を動かしながら Kubernetes の基本を学べるコースです。"
+  },
+  "learn-linux": {
+   "title": "Linux 入門",
+   "description": "ブラウザー上のシェルで、ファイル操作・テキスト処理・パーミッション・パッケージ管理など Linux のコマンドラインを、調査ミッションを通して基礎から学べるコースです。"
   }
  }
 }
