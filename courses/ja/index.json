@@ -87,6 +87,34 @@
   "learn-object-oriented-programming-python": {
    "title": "Python で学ぶオブジェクト指向プログラミング",
    "description": "ゲーム「Age of Dragons」を作りながら、クラス、カプセル化、抽象化、継承、ポリモーフィズムを Python で一から学べるコースです。"
+  },
+  "learn-git-2": {
+   "title": "Git 入門 2",
+   "description": "フォーク、リベースやマージのコンフリクト、スカッシュ、スタッシュ、ワークツリー、バイセクトなど、チーム開発で欠かせない Git の実践テクニックを手を動かして学べるコースです。"
+  },
+  "learn-git": {
+   "title": "Git 入門",
+   "description": "Git の基本から、ブランチ、マージ、リベース、リセット、GitHub での共同作業まで、コマンドを実際に打ちながら学べるコースです。"
+  },
+  "learn-http-clients-golang": {
+   "title": "Go で学ぶ HTTP クライアント",
+   "description": "HTTP リクエストとレスポンス、JSON、DNS、URL、ヘッダー、HTTP メソッド、HTTPS、エラー処理、cURL までを、Go の net/http で実際に手を動かしながら学べるコースです。"
+  },
+  "learn-http-clients-typescript": {
+   "title": "TypeScript で学ぶ HTTP クライアント",
+   "description": "HTTP リクエストとレスポンス、URL、エラー処理、JSON、HTTP メソッド、HTTPS、実行時のバリデーションまでを、TypeScript の fetch で実際に手を動かしながら学べるコースです。"
+  },
+  "learn-http-protocol-golang": {
+   "title": "HTTP プロトコル入門（Go）",
+   "description": "Go で HTTP/1.1 サーバーをゼロから作りながら、TCP からリクエスト・レスポンス・チャンク転送まで HTTP の仕組みを学べるコースです。"
+  },
+  "learn-pub-sub-rabbitmq-golang": {
+   "title": "Pub/Sub 入門：RabbitMQ と Go",
+   "description": "RabbitMQ と Go を使って、Pub/Sub の考え方からキュー、ルーティング、配信保証、スケーリングまで、ゲーム「Peril」を作りながら学べるコースです。"
+  },
+  "learn-pub-sub-rabbitmq-typescript": {
+   "title": "Pub/Sub 入門：RabbitMQ と TypeScript",
+   "description": "RabbitMQ と TypeScript を使って、Pub/Sub の考え方から、キュー、ルーティング、配信保証、スケーリングまで、手を動かしながら学べるコースです。"
   }
  }
 }
