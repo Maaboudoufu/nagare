@@ -143,6 +143,10 @@
   "learn-linux": {
    "title": "Linux 入門",
    "description": "ブラウザー上のシェルで、ファイル操作・テキスト処理・パーミッション・パッケージ管理など Linux のコマンドラインを、調査ミッションを通して基礎から学べるコースです。"
+  },
+  "learn-data-structures-and-algorithms-python-2": {
+   "title": "Python で学ぶデータ構造とアルゴリズム 2",
+   "description": "ダイクストラ法、ベルマン–フォード法、ヒープ、A* 探索、N クイーン、動的計画法、編集距離、線形計画法を、Python で手を動かしながら学べるコースです。"
   }
  }
 }
