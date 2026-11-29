@@ -179,6 +179,22 @@
   "learn-javascript": {
    "title": "JavaScript 入門",
    "description": "変数や関数からオブジェクト、クラス、非同期処理まで、JavaScript を手を動かしながら学べるコースです。"
+  },
+  "learn-golang": {
+   "title": "Go 入門",
+   "description": "変数、関数、構造体、インターフェース、ゴルーチンとチャネル、ジェネリクスまで、Go の基礎を手を動かしながら学べるコースです。"
+  },
+  "learn-data-structures-and-algorithms-python": {
+   "title": "Python で学ぶデータ構造とアルゴリズム",
+   "description": "ビッグ・オー解析とソートから、スタック、キュー、連結リスト、木、ハッシュマップ、グラフ、P vs NP まで、Python で手を動かしながら学べるコースです。"
+  },
+  "learn-retrieval-augmented-generation": {
+   "title": "RAG（検索拡張生成）入門",
+   "description": "RAG（検索拡張生成）を、キーワード検索から意味検索、リランキング、LLM による回答生成まで、手を動かしながら学べるコースです。"
+  },
+  "learn-ai-coding": {
+   "title": "AI コーディング入門",
+   "description": "OpenCode を使いながら、AI コーディングエージェントを実際の開発で使いこなすための考え方と設定、プロンプトの書き方を学べるコースです。"
   }
  }
 }
