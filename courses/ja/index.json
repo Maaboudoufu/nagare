@@ -3,6 +3,90 @@
   "learn-python-beginners": {
    "title": "Python 入門",
    "description": "関数、ループ、データ構造、デバッグ、問題解決まで、手を動かしながら Python をゼロから学べるコースです。"
+  },
+  "build-asteroids-python": {
+   "title": "Python と Pygame で Asteroids を作ろう",
+   "description": "Python と Pygame を使って、クラシックゲームの Asteroids を一から作りながら、複数ファイル構成の開発やドキュメントの読み方、オブジェクト指向を学べるコースです。"
+  },
+  "build-blog-aggregator-golang": {
+   "title": "Go で作るブログアグリゲーター",
+   "description": "Go と PostgreSQL で RSS フィードを集めて読める CLI ツール「Gator」を、sqlc や goose も使いながら作るコースです。"
+  },
+  "build-blog-aggregator-typescript": {
+   "title": "TypeScript でブログアグリゲーターを作ろう",
+   "description": "TypeScript と PostgreSQL を使って、RSS フィードを集めて閲覧できる CLI ツール「Gator」を作りながら、データベース連携と常駐サービスの書き方を学べるコースです。"
+  },
+  "build-bookbot-python": {
+   "title": "Python で BookBot を作ろう",
+   "description": "小説を分析して単語数や文字数のレポートを出力する Python プログラムを、環境構築からゼロで作り上げる初めてのプロジェクトです。"
+  },
+  "build-capstone-project": {
+   "title": "最終プロジェクト",
+   "description": "Boot.dev の総仕上げとして、自分のアイデアで 40 時間以上かけて本格的なプロジェクトを作り、履歴書や GitHub に載せられる成果物に仕上げます。"
+  },
+  "build-maze-solver-python": {
+   "title": "Python で迷路ソルバーを作ろう",
+   "description": "Tkinter で迷路を描画し、深さ優先探索で壁を壊して迷路を生成し、さらに自分で解くところまでを Python で作るプロジェクトです。"
+  },
+  "build-personal-project-1": {
+   "title": "最初の個人プロジェクト",
+   "description": "手取り足取りの指示から離れ、自分で選んだアイデアをゼロから形にして、プロジェクトを小さく分けて進める力を身につけます。"
+  },
+  "build-personal-project-2": {
+   "title": "2 つ目の個人プロジェクト",
+   "description": "HTTP と API の知識を活かして、実世界のデータを使った自分だけのプロジェクトを 20〜40 時間かけて作ります。"
+  },
+  "build-pokedex-cli-golang": {
+   "title": "ポケモン図鑑 CLI を作ろう（Go）",
+   "description": "Go で PokéAPI からデータを取得し、REPL とキャッシュを備えたポケモン図鑑 CLI を作りながら、JSON の扱いや HTTP リクエスト、並行処理を学べるコースです。"
+  },
+  "build-pokedex-cli-typescript": {
+   "title": "ポケモン図鑑 CLI を作ろう（TypeScript）",
+   "description": "TypeScript で PokéAPI からデータを取得し、REPL とキャッシュを備えたポケモン図鑑 CLI を作りながら、HTTP リクエストやテスト、CLI 開発の流れを学べるコースです。"
+  },
+  "build-web-scraper-golang": {
+   "title": "Go で作る Web スクレイパー",
+   "description": "Go で Web クローラーを作りながら、HTTP リクエスト、HTML の解析、テスト、並行処理、レポート出力までを実践的に学べるコースです。"
+  },
+  "build-web-scraper-python": {
+   "title": "Python で作る Web スクレイパー",
+   "description": "Python で Web クローラーを作りながら、HTTP リクエスト、HTML の解析、テスト、asyncio による非同期処理、レポート出力までを実践的に学べるコースです。"
+  },
+  "build-web-scraper-typescript": {
+   "title": "TypeScript で作る Web スクレイパー",
+   "description": "Node.js と TypeScript で、サイト内のリンクをたどって情報を集める Web クローラーを、テストを書きながらゼロから作るコースです。"
+  },
+  "learn-terraform": {
+   "title": "Terraform 入門",
+   "description": "OpenTofu を使って、プロバイダー、リソース、変数、ステート、モジュールまで、インフラのコード化をゼロから手を動かして学べるコースです。"
+  },
+  "build-ai-agent-python": {
+   "title": "AI エージェントを Python で作ろう",
+   "description": "Python で、コードを読み書きして実行できる AI エージェントを一から作ります。LLM の API、関数呼び出し、エージェントループまで、手を動かしながら学べるプロジェクトです。"
+  },
+  "build-static-site-generator-python": {
+   "title": "静的サイトジェネレーターを Python で作ろう",
+   "description": "Markdown を HTML に変換する静的サイトジェネレーターを Python でゼロから作り、自分のサイトを公開するまでを体験できるコースです。"
+  },
+  "learn-ci-cd-github-docker-golang": {
+   "title": "CI/CD 入門：GitHub Actions、Docker、Go",
+   "description": "GitHub Actions、Docker、Go を使って、テスト・ビルド・デプロイを自動化する CI/CD パイプラインを構築し、Web アプリを Google Cloud Run に公開するコースです。"
+  },
+  "learn-ci-cd-github-docker-typescript": {
+   "title": "CI/CD 入門：GitHub Actions、Docker、TypeScript",
+   "description": "GitHub Actions と Docker を使って、テスト・ビルド・デプロイを自動化する CI/CD パイプラインを TypeScript のアプリで一から作るコースです。"
+  },
+  "learn-docker": {
+   "title": "Docker 入門",
+   "description": "イメージ、ボリューム、ネットワーク、Dockerfile、Docker Hub への公開まで、Docker とコンテナ化を手を動かしながら学べるコースです。"
+  },
+  "learn-http-clients-python": {
+   "title": "Python で学ぶ HTTP クライアント",
+   "description": "HTTP リクエストとレスポンス、URL、非同期処理、JSON、HTTP メソッド、HTTPS までを、Python の pyfetch で実際に手を動かしながら学べるコースです。"
+  },
+  "learn-object-oriented-programming-python": {
+   "title": "Python で学ぶオブジェクト指向プログラミング",
+   "description": "ゲーム「Age of Dragons」を作りながら、クラス、カプセル化、抽象化、継承、ポリモーフィズムを Python で一から学べるコースです。"
   }
  }
 }
