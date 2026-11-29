@@ -195,6 +195,18 @@
   "learn-ai-coding": {
    "title": "AI コーディング入門",
    "description": "OpenCode を使いながら、AI コーディングエージェントを実際の開発で使いこなすための考え方と設定、プロンプトの書き方を学べるコースです。"
+  },
+  "learn-web-security-golang": {
+   "title": "Go で学ぶ Web セキュリティ",
+   "description": "Go 製の脆弱な Web アプリを相手に、認証・認可・インジェクション・XSS などの脆弱性を自分の手で修正しながら、実践的な Web セキュリティを学べるコースです。"
+  },
+  "learn-aws": {
+   "title": "AWS 入門",
+   "description": "AWS の CLI を使いながら、サーバー、ネットワーク、データベース、権限管理といったクラウドインフラの基本を手を動かして学べるコースです。"
+  },
+  "learn-pandas": {
+   "title": "pandas 入門",
+   "description": "Python の pandas を使って、データの読み込みから整形、クリーニング、結合まで、実践的なデータ処理を手を動かしながら学べるコースです。"
   }
  }
 }
