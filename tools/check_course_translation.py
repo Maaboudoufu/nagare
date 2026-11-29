@@ -9,8 +9,13 @@ import json, os, re, sys
 from collections import Counter
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-FENCE = re.compile(r'```.*?```', re.S)
-INLINE = re.compile(r'`[^`\n]+`')
+# A fence closes on a line with the same run of backticks, so ```` can wrap ```; inline code may use `` to wrap a `
+FENCE = re.compile(r'^[ \t]*(`{3,})[^\n]*\n.*?^[ \t]*\1[ \t]*$', re.M | re.S)
+INLINE_RE = re.compile(r'(?<![`\\])(`+)(?!`)[^\n]+?(?<!`)\1(?!`)')
+
+
+def inline(s):
+    return [m.group(0) for m in INLINE_RE.finditer(s)]
 URL = re.compile(r'\]\(\s*<?([^)\s>]+)')
 CALLOUT = re.compile(r'\[![\w]+\]')
 
@@ -18,7 +23,7 @@ CALLOUT = re.compile(r'\[![\w]+\]')
 def parts(md):
     md = md or ''
     rest = FENCE.sub('', md)
-    return {'code blocks': FENCE.findall(md), 'inline code': sorted(INLINE.findall(rest)),
+    return {'code blocks': [m.group(0) for m in FENCE.finditer(md)], 'inline code': sorted(inline(rest)),
             'links': sorted(URL.findall(rest)), 'callouts': CALLOUT.findall(rest)}
 
 
@@ -50,7 +55,7 @@ def check(slug, tr, chapters=None):
                     if parts(tq['question'])[name] != want:
                         problems.append(f'{where}: question {qi} {name} differ')
                 for ai, a in enumerate(q['answers']):
-                    if Counter(INLINE.findall(a)) != Counter(INLINE.findall(tq['answers'][ai])):
+                    if Counter(inline(a)) != Counter(inline(tq['answers'][ai])):
                         problems.append(f'{where}: question {qi} answer {ai} inline code differs')
     return problems
 
