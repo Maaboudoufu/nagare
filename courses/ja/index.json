@@ -163,6 +163,22 @@
   "learn-power-bi": {
    "title": "Power BI 入門",
    "description": "Power BI Desktop を使い、データの取り込みから DAX、グラフ作成、ダッシュボードの設計・共有まで、実務で使えるデータビジュアライゼーションを手を動かして学べるコースです。"
+  },
+  "learn-typescript": {
+   "title": "TypeScript 入門",
+   "description": "TypeScript の型注釈・ユニオン・オブジェクト型・インターフェースなどを、チャットアプリ作りを通して実践しながら学べる入門コースです。"
+  },
+  "learn-memory-management-c": {
+   "title": "C 言語で学ぶメモリ管理",
+   "description": "C 言語でメモリ管理の仕組みを学び、ポインター、ヒープ、ガベージコレクションまでを、Sneklang というミニ言語を作りながら身につけるコースです。"
+  },
+  "learn-logging-observability-golang": {
+   "title": "Go で学ぶロギングとオブザーバビリティ",
+   "description": "Go の log と slog でロギングを実践し、構造化ログ、メトリクス、トレースまで学んで、サービスにオブザーバビリティ（可観測性）を組み込みます。"
+  },
+  "learn-javascript": {
+   "title": "JavaScript 入門",
+   "description": "変数や関数からオブジェクト、クラス、非同期処理まで、JavaScript を手を動かしながら学べるコースです。"
   }
  }
 }
