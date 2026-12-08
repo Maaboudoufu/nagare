@@ -77,7 +77,8 @@ export function localizeCourse(c, tr, code) {
       Object.assign(l, {title:tl.title || l.title, readme:tl.readme || l.readme, prompt:tl.prompt ?? l.prompt});
       (l.questions || []).forEach((q, qi) => {
         const tq = tl.questions?.[qi];
-        if (tq) { q.question = tq.question; q.labels = tq.answers; }
+        // Explanations are keyed by the English answer; none translated → the localized generic fallback.
+        if (tq) { q.question = tq.question; q.labels = tq.answers; q.explanations = tq.explanations; }
       });
     }
   });
