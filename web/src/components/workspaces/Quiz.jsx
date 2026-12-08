@@ -47,7 +47,9 @@ export default function Quiz({lesson: l}) {
               })}
             </div>
             <p className={'feedback' + (chosen == null ? '' : right ? ' pass' : ' fail')} role="status" aria-live="polite">
-              {chosen != null && (right ? <><Icon name="circle-check"/>{t('Correct')}</> : <><Icon name="circle-x"/>{t('Not quite. Try another answer.')}</>)}
+              {chosen != null && (right
+                ? <><Icon name="circle-check"/>{t('Correct')}</>
+                : <><Icon name="circle-x"/><span>{q.explanations?.[chosen] ?? t('Not quite. Try another answer.')}</span></>)}
             </p>
           </div>
         );
